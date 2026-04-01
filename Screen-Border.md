@@ -27,7 +27,7 @@ local BorderModule = rbxImersion:LoadModule("screenBorder")
 local rbxImersion = require(game:GetService("ReplicatedStorage").rbxImersion.rbxImersion) -- Load the rbxImersion Module Loader
 local BorderModule = rbxImersion:LoadModule("screenBorder") -- Load the screenBorder component
 Border = BorderModule.Get() -- Create or get the screen border
-Border:Enable() -- Set the ScreenGui.Enabled to true, however the border will not be visible since the transparency is set to 0
+Border:Enable() -- Set the ScreenGui.Enabled to true, however the border will not be visible since the transparency is set to 1
 Border:ChangeColor(ColorSequence.new({
 	ColorSequenceKeypoint.new(0, Color3.new(0, 0, 1)),
 	ColorSequenceKeypoint.new(1, Color3.new(1, 0, 0))
