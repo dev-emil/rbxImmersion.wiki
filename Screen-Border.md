@@ -1,16 +1,16 @@
-## General Information:
-### Loading the component:
+## General Information
+### Loading the component
 ```lua
 local BorderModule = rbxImersion:LoadModule("screenBorder")
 ```
-### Preview:
+### Preview
 <img src="https://github.com/user-attachments/assets/0398ea67-cfa0-4f9e-905a-2c37b970168b" style="max-width: 100%; height: auto;" />
 
-### Tree:
+### Tree
 <img width="133" height="166" alt="image" src="https://github.com/user-attachments/assets/675b46b3-94f1-4f4d-90cc-1fb8d8413c83" />
 
 
-## Methods:
+## Methods
 `Border.Get()` Creates or loads the border  
 `Border.Enable()` / `Border.Disable()` Turns the enabled property of the ScreenGui to true/false  
 `Border:Fade(time: number, transparency: number)` Tweens the Transparency of the border in x seconds  
@@ -22,7 +22,7 @@ local BorderModule = rbxImersion:LoadModule("screenBorder")
 `Border:Rotate(angle: number)` Sets the rotation to a specific value  
 
 
-## Example Usage:
+## Example Usage
 ```lua
 local rbxImersion = require(game:GetService("ReplicatedStorage").rbxImersion.rbxImersion) -- Load the rbxImersion Module Loader
 local BorderModule = rbxImersion:LoadModule("screenBorder") -- Load the screenBorder component
