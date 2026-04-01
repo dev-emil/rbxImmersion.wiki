@@ -1,7 +1,11 @@
-## Loading the component:
+## General Information:
+### Loading the component:
 ```lua
 local BorderModule = rbxImersion:LoadModule("screenBorder")
 ```
+### Preview:
+<img width="1019" height="539" alt="image" src="https://github.com/user-attachments/assets/c7bca33a-c409-4913-b370-fe50d89a87d8" />
+
 
 ## Tree:
 <img width="133" height="166" alt="image" src="https://github.com/user-attachments/assets/675b46b3-94f1-4f4d-90cc-1fb8d8413c83" />
