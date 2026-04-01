@@ -4,7 +4,7 @@
 local BorderModule = rbxImersion:LoadModule("screenBorder")
 ```
 ### Preview:
-<img width="1019" height="539" alt="image" src="https://github.com/user-attachments/assets/c7bca33a-c409-4913-b370-fe50d89a87d8" />
+<img width="1019" height="539" alt="image" src="https://github.com/user-attachments/assets/0398ea67-cfa0-4f9e-905a-2c37b970168b" />
 
 
 ## Tree:
