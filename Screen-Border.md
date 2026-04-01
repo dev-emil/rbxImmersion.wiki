@@ -19,7 +19,7 @@ local BorderModule = rbxImersion:LoadModule("screenBorder")
 `Border:Rotate(angle: number)` Sets the rotation to a specific value  
 
 
-### Example Usage:
+## Example Usage:
 ```lua
 local rbxImersion = require(game:GetService("ReplicatedStorage").rbxImersion.rbxImersion) -- Load the rbxImersion Module Loader
 local BorderModule = rbxImersion:LoadModule("screenBorder") -- Load the screenBorder component
