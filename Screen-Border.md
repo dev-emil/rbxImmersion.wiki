@@ -11,7 +11,7 @@ local BorderModule = require(path.to.rbxImersion.script).screenBorder
 
 
 ## Methods
-`Border.Get()` Creates or loads the border  
+`local Border = BorderModule.Get()` Creates or loads the border  
 `Border.Enable()` / `Border.Disable()` Turns the enabled property of the ScreenGui to true/false  
 `Border:Fade(time: number, transparency: number)` Tweens the Transparency of the border in x seconds  
 `Border:ChangeColor(color: ColorSequence)` Change the Color of the Gradient to a ColorSequence  
