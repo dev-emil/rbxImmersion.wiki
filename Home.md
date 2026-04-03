@@ -1,3 +1,3 @@
-Welcome to the rbxImersion wiki!
+Welcome to the rbxImmersion wiki!
 
-rbxImersion is a Roblox Mdoule designed to improve the imersion inside of Roblox games
+rbxImmersion is a Roblox Mdoule designed to improve the immersion inside of Roblox games
