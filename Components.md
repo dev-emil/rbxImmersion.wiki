@@ -1,5 +1,5 @@
 Components are module scripts with the actual functionality of rbxImersion
-## Usage of an component:
+## Usage of an components:
 ```lua
 local ComponentModule = require(path.to.rbxImersion.script).componentName
 local Component = ComponentModule.Get()
