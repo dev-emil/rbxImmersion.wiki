@@ -1,7 +1,7 @@
 ## General Information
 ### Loading the component
 ```lua
-local CameraModule = require(path.to.rbxImersion.script).Camera
+local CameraModule = require(path.to.rbxImmersion.script).Camera
 ```
 
 
@@ -17,9 +17,9 @@ local CameraModule = require(path.to.rbxImersion.script).Camera
 
 ## Example Usage
 ```lua
-local rbxImersion = require(game:GetService("ReplicatedStorage").rbxImersion.rbxImersion) -- Load the rbxImersion Module Loader
+local rbxImmersion = require(game:GetService("ReplicatedStorage").rbxImmersion.rbxImmersion) -- Load the rbxImmersion Module Loader
 
-local CameraModule = rbxImersion.Camera -- Load the camera component
+local CameraModule = rbxImmersion.Camera -- Load the camera component
 local Camera = CameraModule.Get() -- Initializes the code
 
 task.wait(3)
