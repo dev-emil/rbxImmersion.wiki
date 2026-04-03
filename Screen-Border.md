@@ -1,7 +1,7 @@
 ## General Information
 ### Loading the component
 ```lua
-local BorderModule = require(path.to.rbxImersion.script).screenBorder
+local BorderModule = require(path.to.rbxImmersion.script).screenBorder
 ```
 ### Preview
 <img src="https://github.com/user-attachments/assets/0398ea67-cfa0-4f9e-905a-2c37b970168b" style="max-width: 100%; height: auto;" />
@@ -32,8 +32,8 @@ local BorderModule = require(path.to.rbxImersion.script).screenBorder
 
 ## Example Usage
 ```lua
-local rbxImersion = require(game:GetService("ReplicatedStorage").rbxImersion.rbxImersion) -- Load the rbxImersion Module Loader
-local BorderModule = rbxImersion.screenBorder -- Load the screenBorder component
+local rbxImmersion = require(game:GetService("ReplicatedStorage").rbxImmersion.rbxImmersion) -- Load the rbxImmersion Module Loader
+local BorderModule = rbxImmersion.screenBorder -- Load the screenBorder component
 local Border = BorderModule.Get() -- Create or get the screen border
 Border:Enable() -- Set the ScreenGui.Enabled to true, however the border will not be visible since the transparency is set to 1
 Border:ChangeColor(ColorSequence.new({
