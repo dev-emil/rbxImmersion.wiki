@@ -12,13 +12,21 @@ local BorderModule = require(path.to.rbxImersion.script).screenBorder
 
 ## Methods
 `local Border = BorderModule.Get()` Creates or loads the border  
+
 `Border:Enable()` / `Border:Disable()` Turns the enabled property of the ScreenGui to true/false  
+
 `Border:Fade(time: number, transparency: number)` Tweens the Transparency of the border in x seconds  
+
 `Border:ChangeColor(color: ColorSequence)` Change the Color of the Gradient to a ColorSequence  
+
 `Border:ChangeColorStatic(color: Color3)` Change the Color of the Gradient to a static color  
+
 `Border:Blink(speed)` Shows the border for x seconds and hides it again  
+
 `Border:StartRotation(speed: number)` Rotates the main gradient so the colors "slide" through the border, **speed is in °/s**  
+
 `Border:StopRotation()` Stops the rotation  
+
 `Border:Rotate(angle: number)` Sets the rotation to a specific value  
 
 
